@@ -1,15 +1,7 @@
-![Profile View Count](https://komarev.com/ghpvc/?username=KnotzerIO)
+# Mark Knotzer
 
-# 👋 Hey, I'm Mark!
-💻 Fullstack Dev | 🎓 Student at FH Campus | 🚀 Currently coding @ [durchblicker.at](https://durchblicker.at)
+building software in Vienna · studying computer science · tinkering with agents
 
-## 🌐 Connect With Me  
+→ [knotzer.io](https://www.knotzer.io) · [LinkedIn](https://www.linkedin.com/in/knotzer)
 
-[![Website](https://img.shields.io/badge/Website-knotzer.io-2648ff?style=for-the-badge&logo=google-chrome&logoColor=white)](http://www.knotzer.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mark%20Knotzer-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/knotzer)
-  
-## 📊 GitHub Wrapped
-<div align="center">
-<img src="https://github-readme-stats-fast.vercel.app/api?username=KnotzerIO&show_icons=true&theme=transparent&hide_border=true" />
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=KnotzerIO&langs_count=8&layout=compact&hide_border=true&theme=transparent" />
-</div>
+![Profile views](https://komarev.com/ghpvc/?username=KnotzerIO&label=views&color=121212&style=flat-square)
